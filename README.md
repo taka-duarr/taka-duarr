@@ -3,19 +3,20 @@
 
 <div align="center">
 
-<!-- Hapus komentar ini SETELAH workflow generate-snake.yml sukses jalan dan branch "output" terbentuk
+<div align="center">
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/taka-duarr/taka-duarr/output/github-contribution-grid-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/taka-duarr/taka-duarr/output/github-contribution-grid-snake.svg">
   <img alt="github-snake" src="https://raw.githubusercontent.com/taka-duarr/taka-duarr/output/github-contribution-grid-snake.svg">
 </picture>
+
 <br/><br/>
--->
 
 <!-- Profile Views & Socials -->
 ![Profile Views](https://komarev.com/ghpvc/?username=taka-duarr&label=Profile+Views&color=764ba2&style=for-the-badge)
 &nbsp;
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/lord_takaa)
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/fear_manss)
 &nbsp;
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/firman-ardiansyah)
 
