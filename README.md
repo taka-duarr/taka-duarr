@@ -1,19 +1,19 @@
 <!-- Header Wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=180&section=header&text=Hi%2C%20I'm%20Firman%20%F0%9F%91%8B&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%7C%20Mobile%20%26%20Full-Stack%20Enthusiast&descAlignY=60&descSize=16" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=180&section=header&text=Hi%2C%20I'm%20Firman&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%7C%20Mobile%20and%20Full-Stack%20Enthusiast&descAlignY=60&descSize=16" width="100%"/>
 
 <div align="center">
 
-<!-- Contribution Snake (aktif setelah setup GitHub Actions di bawah) -->
+<!-- Hapus komentar ini SETELAH workflow generate-snake.yml sukses jalan dan branch "output" terbentuk
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/taka-duarr/taka-duarr/output/github-contribution-grid-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/taka-duarr/taka-duarr/output/github-contribution-grid-snake.svg">
   <img alt="github-snake" src="https://raw.githubusercontent.com/taka-duarr/taka-duarr/output/github-contribution-grid-snake.svg">
 </picture>
-
-<br/>
+<br/><br/>
+-->
 
 <!-- Profile Views & Socials -->
-[![Profile Views](https://visitcount.itsvg.in/api?id=taka-duarr&icon=0&color=0)](https://visitcount.itsvg.in)
+![Profile Views](https://komarev.com/ghpvc/?username=taka-duarr&label=Profile+Views&color=764ba2&style=for-the-badge)
 &nbsp;
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/lord_takaa)
 &nbsp;
@@ -82,14 +82,6 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=taka-duarr&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact" height="165"/>
   <br/><br/>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=taka-duarr&theme=tokyonight&hide_border=false"/>
-</div>
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=taka-duarr&theme=tokyonight&no-frame=false&no-bg=true&margin-w=4"/>
 </div>
 
 ---
