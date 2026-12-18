@@ -30,12 +30,17 @@
 
 ## 💫 About Me
 
-- 👋 Hi, I'm **Firman Ardiansyah** — a student at **Institut Teknologi Adhi Tama Surabaya (ITATS)**.
-- 🚀 Building **web, mobile, and backend** applications while continuously sharpening my software engineering skills.
-- 🌱 Currently exploring **Flutter, React Native, Laravel, Go**, and experimenting with **Rust & AI integrations**.
-- 🤝 Open to **collaborating on programming projects** and learning together.
-- 💬 Ask me about **web/mobile dev** — or *how to make some money* 💸.
-- ⚡ Fun fact: Started out as a curious beginner, now hooked on shipping random cool projects.
+Hey, I'm **Firman Ardiansyah**, a Computer Science student at **ITATS Surabaya** and a builder at heart. I love turning random ideas into working apps, ranging from mobile streaming and comic apps, multiplayer games, and web platforms to experimenting with AI and systems programming.
+
+Right now, I'm **on the road to becoming a Senior Developer**, shifting focus from just *making things work* to building **clean, scalable, and production ready software**.
+
+<br/>
+
+🔭 **What I build:** Mobile apps (**Flutter / React Native**), web apps (**Laravel / TypeScript**), fast APIs (**Go / Rust**), and fun side projects.<br/>
+🧠 **Current focus:** System architecture, clean code, performance, and practical AI integrations.<br/>
+🤝 **Open to:** Collaborating on impactful projects, team builds, and exchanging ideas with fellow devs.<br/>
+💬 **Ask me about:** Mobile or Web dev, random project ideas, or *how to turn code into money* 💸.<br/>
+⚡ **Habit:** If an idea pops up at night, there's a high chance it becomes a new repo before morning.
 
 ---
 
