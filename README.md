@@ -3,6 +3,11 @@
 
 <div align="center">
 
+<img src="gif1.gif" height="160" alt="gif 1"/>
+&nbsp;&nbsp;&nbsp;
+<img src="gif2.gif" height="160" alt="gif 2"/>
+<br/><br/>
+
 <div align="center">
 
 <picture>
